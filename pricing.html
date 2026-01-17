@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing etalase  - Toko Sembako Sederhana</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background-color: #28a745 !important; /* Hijau untuk header */
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: white !important;
+        }
+        .nav-link {
+            color: white !important;
+        }
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        
+        .card-1 { background: linear-gradient(135deg, #ff9a9e, #3710e7); }
+        .card-2 { background: linear-gradient(135deg, #1addd3, #ee1c5f); }
+        .card-3 { background: linear-gradient(135deg, #e453bb, #77766c); }
+        .card-4 { background: linear-gradient(135deg, #ae3abb, #f5576c); }
+        .card-5 { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+        .card-6 { background: linear-gradient(135deg, #43e97b, #38f9d7); }
+        .card-7 { background: linear-gradient(135deg, #fa709a, #fee140); }
+        .card-8 { background: linear-gradient(135deg, #a8c0ff, #3f2b96); }
+        .card-9 { background: linear-gradient(135deg, #a8c0ff, #3f2b96); }
+        .card-10 { background: linear-gradient(135deg, #849ddb, #3c3753); }
+        .card-11 { background: linear-gradient(135deg, #2da9da, #7565be); }
+        .card-12 { background: linear-gradient(135deg, #646566, #9b8dd8); }
+        .card-13 { background: linear-gradient(135deg, #9b9da0, #837e9c); }
+        .card-14 { background: linear-gradient(135deg, #159c7b, #313033); }
+        .card-15 { background: linear-gradient(135deg, #5a71aa, #265e4d); }
+        .card-16 { background: linear-gradient(135deg, #4c3392, #4c7277); }
+        .card-17 { background: linear-gradient(135deg, #22459e, #39ce5e); }
+        .card-18 { background: linear-gradient(135deg, #6981c0, #8529b9); }
+        .card-19 { background: linear-gradient(135deg, #0a46dd, #036161); }
+        .card-20 { background: linear-gradient(135deg, #425fa8, #6a9442); }
+        .card-21 { background: linear-gradient(135deg, #9e6f28, #240c91); }
+        .card-22 { background: linear-gradient(135deg, #0ea068, #871bc5); }
+        .card-23 { background: linear-gradient(135deg, #a823c9, #0e84b3); }
+        .card-24 { background: linear-gradient(135deg, #274ba5, #b421c2); }
+        .card-25 { background: linear-gradient(135deg, #140b88, #c91d1d); }
+        .card-body {
+            color: white;
+        }
+        .card-title {
+            font-weight: bold;
+        }
+        .btn-custom {
+            background-color: #28a745;
+            border-color: #28a745;
+        }
+        .btn-custom:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+        }
+
+        .text-dark {
+            margin-top: 80px; /* Memberi jarak agar tidak tertutup navbar */
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Daftar Harga Etalase Kategori Bumbu Dapur</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 PRO">
+        <h1 class="text-center mb-4 text-dark">Daftar Harga Produk</h1>
+        <p class="text-center mb-5 text-muted">Berikut adalah harga produk bahan pokok kami. Semua harga dalam Rupiah (IDR) dan dapat berubah sewaktu-waktu.</p>
+        
+        <div class="row">
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-1">
+                    <img src="pro-images/pro1.jpg" class="card-img-top" alt="Beras">
+                    <div class="card-body">
+                        <h5 class="card-title">Bango</h5>
+                        <h6 class="card-title">Kecap Manis</h6>
+                        <p class="card-text">(Botol 550ml).</p>
+                        <p class="fw-bold">Rp 23.000 - Rp 28.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-2">
+                    <img src="pro-images/pro2.jpg" class="card-img-top" alt="Gula">
+                    <div class="card-body">
+                        <h5 class="card-title">ABC</h5>
+                        <h6>Kecap Manis</h6>
+                        <p class="card-text"> (Botol 520ml)</p>
+                        <p class="fw-bold">Rp 20.000 - Rp 25.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-3">
+                    <img src="pro-images/pro3.jpg" class="card-img-top" alt="Minyak Goreng">
+                    <div class="card-body">
+                        <h5 class="card-title">ABC</h5>
+                        <h6>Saus Sambal Original</h6>
+                        <p class="card-text">(Botol 335ml)</p>
+                        <p class="fw-bold">Rp 13.000 - Rp 16.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-4">
+                    <img src="pro-images/pro4.jpg" class="card-img-top" alt="Tepung Terigu">
+                    <div class="card-body">
+                        <h5 class="card-title">Indofood</h5>
+                        <p class="card-text">Saus Sambal Pedas (Botol 335ml)</p>
+                        <p class="fw-bold">Rp 12.000 - Rp 15.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-5">
+                    <img src="pro-images/pro5.jpg" class="card-img-top" alt="Garam">
+                    <div class="card-body">
+                        <h5 class="card-title">Del Monte </h5>
+                        <p class="card-text">Saus Tomat (Botol 330ml)</p>
+                        <p class="fw-bold">Rp 10.000 - Rp 13.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-6">
+                    <img src="pro-images/pro6.jpg" class="card-img-top" alt="Kopi">
+                    <div class="card-body">
+                        <h5 class="card-title">Saori</h5>
+                        <p class="card-text">Saus Tiram (Botol 133ml)</p>
+                        <p class="fw-bold">Rp 10.000 - Rp 13.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-7">
+                    <img src="pro-images/pro7.jpg" class="card-img-top" alt="Teh">
+                    <div class="card-body">
+                        <h5 class="card-title">Royco</h5>
+                        <p class="card-text">Kaldu Ayam Bubuk (220g).</p>
+                        <p class="fw-bold">Rp 10.000 - Rp 13.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-8">
+                    <img src="pro-images/pro8.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Sasa</h5>
+                        <p class="card-text">MSG Penyedap Rasa (250g).</p>
+                        <p class="fw-bold">Rp 11.000 - Rp 14.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-9">
+                    <img src="pro-images/pro9.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Ajinomoto</h5>
+                        <p class="card-text">MSG Umami (250g)</p>
+                        <p class="fw-bold">Rp 10.000 - Rp 13.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-10">
+                    <img src="pro-images/pro10.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Desaku</h5>
+                        <p class="card-text">Ketumbar Bubuk (Renceng isi 12 sachet).</p>
+                        <p class="fw-bold">Rp 8.000 - Rp 10.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-11">
+                    <img src="pro-images/pro11.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Desaku</h5>
+                        <p class="card-text">Kunyit Bubuk (Renceng isi 12 sachet).</p>
+                        <p class="fw-bold">Rp 10.000 - Rp 12.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-12">
+                    <img src="pro-images/pro12.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Kara</h5>
+                        <p class="card-text">Santan Kelapa Cair Siap Pakai (200ml).</p>
+                        <p class="fw-bold"> Rp 15.000 – Rp 20.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-13">
+                    <img src="pro-images/pro13.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Kara</h5>
+                        <p class="card-text">Santan Bubuk (Renceng isi 10 sachet).</p>
+                        <p class="fw-bold">Rp 14.000 - Rp 17.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-14">
+                    <img src="pro-images/pro14.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Indofood</h5>
+                        <p class="card-text">Bumbu Instan Nasi Goreng (Sachet).</p>
+                        <p class="fw-bold">Rp 2.500 - Rp 4.000</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-15">
+                    <img src="pro-images/pro15.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Indofood</h5>
+                        <p class="card-text">Bumbu Instan Rendang (Sachet).</p>
+                        <p class="fw-bold">Rp 6.000 - Rp 8.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-16">
+                    <img src="pro-images/pro16.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Bamboe</h5>
+                        <p class="card-text">Bumbu Instan Soto Ayam (Sachet).</p>
+                        <p class="fw-bold">Rp 5.000 - Rp 7.000</p>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-18">
+                    <img src="pro-images/pro18.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Refina</h5>
+                        <p class="card-text">Garam Meja Beryodium (500g).</p>
+                        <p class="fw-bold">Rp 4.000 - Rp 6.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-19">
+                    <img src="pro-images/pro19.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Dixi</h5>
+                        <p class="card-text">Cuka Makan (Botol 100ml)</p>
+                        <p class="fw-bold">Rp 3.000 - Rp 5.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-20">
+                    <img src="pro-images/pro20.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">MamaSuka</h5>
+                        <p class="card-text">Tepung Bumbu Serbaguna Krispi (210g).</p>
+                        <p class="fw-bold">Rp 6.000 - Rp 8.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-21">
+                    <img src="pro-images/pro21.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Kobe</h5>
+                        <p class="card-text">Tepung Bumbu Kentucky Super Crispy (200g).</p>
+                        <p class="fw-bold">Rp 6.000 - Rp 8.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-22">
+                    <img src="pro-images/pro22.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">ABC</h5>
+                        <p class="card-text">Terasi Udang (Sachet Renceng isi 20)</p>
+                        <p class="fw-bold">Rp 18.000 - Rp 22.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-23">
+                    <img src="pro-images/pro23.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Lee Kum Kee</h5>
+                        <p class="card-text"> Minyak Wijen (Botol 115ml).</p>
+                        <p class="fw-bold">Rp 35.000 - Rp 42.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <div class="card h-100 card-24">
+                    <img src="pro-images/pro24.jpg" class="card-img-top" alt="Mie Instan">
+                    <div class="card-body">
+                        <h5 class="card-title">Finna</h5>
+                        <p class="card-text">Sambal Uleg Teri 18 gr (sachet/pack isi 10)</p>
+                        <p class="fw-bold">Rp 15.000 - Rp 20.000</p>
+                    </div>
+                </div>
+            </div>
+
+           
+        
+        <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-custom">Kembali ke Halaman Utama</a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+</body>
+</html>
